@@ -1,0 +1,2 @@
+#!/bin/bash
+ls --help | grep -i "sort by"
