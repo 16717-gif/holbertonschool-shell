@@ -1,2 +1,2 @@
 #!/bin/bash
-ls --help | grep -i "sort by"
+ls -1t | head -10
